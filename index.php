@@ -1,3 +1,9 @@
+<!-- Anggota Kelompok 4:
+- Bagus Athallah              (24060123120002)
+- Aulia Raffa Satria          (24060123140050)
+- Agathan Khairy Bowo Laksono (24060123140129)
+- Aura Cantika Nabila Amelia  (24060123140161) -->
+
 <?php
 $errors = [];
 $formSubmitted = false;
